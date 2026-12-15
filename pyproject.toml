@@ -1,0 +1,4 @@
+[project]
+name = "malez"
+version = "0.1.0"
+description = "malez: compact csv utility for width check (python)"
